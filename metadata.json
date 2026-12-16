@@ -1,0 +1,6 @@
+{
+  "name": "数学Ⅲ+C 青チャート PDFダウンローダー & ビューア",
+  "description": "Scribd上の「数学Ⅲ+C 青チャート」全325ページを高画質PDFとしてダウンロード・閲覧できる専門ビューア＆ダウンローダー",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
